@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "com.example.focusmode.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [],
+  "injectors": { "defaultRequire": 0 }
+}

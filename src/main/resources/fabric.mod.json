@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "focusmode",
+  "version": "${version}",
+  "name": "FocusMode",
+  "description": "Client-side visual focus mode for Minecraft.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.focusmode.FocusModeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
